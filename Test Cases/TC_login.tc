@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_login</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>syahrill.ramadhan02</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>syahrill.ramadhan02</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>c3a543c4-ed09-4225-820f-c5ed7028cb65</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>c3a543c4-ed09-4225-820f-c5ed7028cb65</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>af7a3582-e998-4cdb-a6b2-4627829b184f</testCaseGuid>
+</TestCaseEntity>

@@ -44,7 +44,7 @@ class LoginDataDriven {
         }
 
         if (!report.isEmpty()) {
-            throw new AssertionError("Login data report:\n- " + report.join('\n- '))
+            throw new RuntimeException("Login data report:\n- " + report.join('\n- '))
         }
     }
 }
