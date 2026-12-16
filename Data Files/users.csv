@@ -1,0 +1,4 @@
+username,password,expectedResult
+alice,Passw0rd!,SUCCESS
+bob,WrongPass,SUCCESS
+carol,Passw0rd!,SUCCESS
